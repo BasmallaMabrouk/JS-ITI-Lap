@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Photo Gallery</title>
+    <link rel="stylesheet" href="../CSS/SlideShow.css">
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h2 class="gallery-title">Memories</h2>
+        
+        <div class="photo-frame">
+            <img id="photo" src="./SlideShow/1.jpg" alt="Gallery Image">
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-secondary" onclick="prev()">Previous</button>
+            <button class="btn btn-primary" onclick="next()">Next</button>
+        </div>
+
+        <div class="slideshow-controls">
+            <button class="btn btn-action" onclick="startSlide()">▶ Play Slideshow</button>
+            <button class="btn btn-stop" onclick="stopSlide()">■ Stop</button>
+        </div>
+    </div>
+
+    <script src="../JS/slidshow.js"></script>
+</body>
+</html>

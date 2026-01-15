@@ -1,0 +1,90 @@
+/* 1. Centering the Calculator */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;     /* Centers vertically */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Deep Purple Gradient */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 2. The Calculator Box */
+.calculator-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 320px;
+}
+
+.title {
+    text-align: center;
+    color: #4a5568;
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+/* 3. The Screen */
+#Answer {
+    width: 100%;
+    height: 70px;
+    background-color: #2d3748; /* Dark Screen */
+    color: #4fd1c5; /* Neon Teal Text */
+    border: none;
+    border-radius: 15px;
+    font-size: 2rem;
+    text-align: right;
+    padding: 0 15px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* 4. Button Styles & Colors */
+.btn {
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s, background-color 0.2s;
+    background-color: #edf2f7;
+    color: #2d3748;
+}
+
+.btn:hover {
+    background-color: #e2e8f0;
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Special Colors */
+.operator {
+    background-color: #feebc8; /* Light Amber */
+    color: #c05621;
+}
+
+.plus {
+    height: 130px; /* Tall button */
+}
+
+.equal {
+    background-color: #48bb78; /* Emerald Green */
+    color: white;
+    height: 130px;
+}
+
+.clear {
+    background-color: #fed7d7; /* Soft Red */
+    color: #c53030;
+}
+
+.zero {
+    width: 130px; /* Wide button */
+}
